@@ -1,0 +1,15 @@
+panel,population,allele_number
+gnomad_like,afr,75038
+gnomad_like,ami,912
+gnomad_like,amr,60014
+gnomad_like,asj,29564
+gnomad_like,eas,44858
+gnomad_like,fin,63920
+gnomad_like,mid,5758
+gnomad_like,nfe,1179586
+gnomad_like,remaining,62454
+gnomad_like,sas,91026
+gtex_like,EUR_AMERICAN,1430
+gtex_like,AFR_AMERICAN,206
+gtex_like,ASIAN_AMERICAN,24
+gtex_like,OTHER_OR_UNREPORTED,16
